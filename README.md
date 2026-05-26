@@ -1,6 +1,3 @@
-# intestinal-epithelium-3d-chip-model
-A 3D Chaste agent-based model of intestinal epithelial morphogenesis under chip-inspired confinement, released as part of a PhD thesis
-
 # 3D Intestinal Epithelium Chip-Inspired Model
 
 This repository contains the core code for a 3D agent-based model of intestinal epithelial morphogenesis in a chip-inspired domain. The model was developed as part of my PhD thesis to study how local cell rules and mechanical interactions can generate villus-like epithelial organisation without prescribing the final tissue shape.
