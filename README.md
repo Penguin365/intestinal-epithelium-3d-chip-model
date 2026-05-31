@@ -14,12 +14,10 @@ The model includes algorithms and rules for:
 
 - confined chip-like simulation geometry
 - epithelial cell proliferation and cell-type assignment
-- target-proportion-based soft and hard cell populations
 - cell-type-dependent mechanical stiffness
 - contact inhibition
 - cell polarity mechanisms
-- boundary interactions
-- 3D epithelial structure formation and homeostasis
+- 3D epithelial structure formation
 
 ## Getting the code and installing dependencies
 
